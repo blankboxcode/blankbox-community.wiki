@@ -1,13 +1,21 @@
 # Getting started
 
-We recommend beginning with one item you can check easily. You do not need to import your entire library to try Blank Box.
+Start with a shelf, a folder or one title you know well. You can grow your library gradually and use physical cataloging, local files or connected services independently.
 
-1. Open the [beta.8 release](https://github.com/blankboxcode/blankbox-community/releases/tag/v0.1.0-beta.8). Choose `blankbox-community-0.1.0-beta.8.zip` for Linux or Docker on Linux; choose `blankbox-community-0.1.0-beta.8-windows-x64.zip` for experimental Windows x64. The source ZIP and GitHub's automatic source archives are not the guided installation package.
+1. Open [Downloads](https://github.com/blankboxcode/blankbox-community#download). Choose the **Linux / Docker ZIP** or the **Windows x64 ZIP** for your computer. Windows remains experimental. Installation packages include the built interface; source archives are for developers.
 2. Verify and extract the installation package, keeping its files together. Follow its `START-HERE.md` and platform guide. First-download publisher trust requires independent confirmation of the signing-key fingerprint; a checksum alone does not establish the publisher. The [Updates guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/UPDATES.md) explains the verifier.
-3. For an empty Linux library, run `sudo ./setup-linux.sh` from the extracted package folder. Choose [direct or home-network access](https://github.com/blankboxcode/blankbox-community/wiki/Access-on-Your-Home-Network). For a restore drill, follow [Recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery) instead; the normal wizard creates a separate installation.
+3. Follow [ZIP installation](https://github.com/blankboxcode/blankbox-community#install-from-a-zip) or the [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker). For Linux's setup wizard, choose [direct or home-network access](https://github.com/blankboxcode/blankbox-community/wiki/Access-on-Your-Home-Network). To recover an existing library, follow [Recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery) before creating a fresh installation.
 4. Open the appropriate address. Claim the first local owner profile using the recovery key read privately on the server. Keep the key for password recovery; normal sign-in uses your username and password.
 5. Complete the setup screens. Add one physical item, index a configured source folder, or deliberately connect Plex/Jellyfin. Selecting a source category in setup does not connect that service or start an import. Allow time for the optional starter reference databases on first startup.
-6. Check the item's details and source, save one correction and protect the work with a backup and an empty-directory restore drill.
+6. Open the title, review its details and sources, and save any correction. Add it to a collection if you want a shelf or group. Configure a backup destination before adding more work you want to protect.
+
+## Choose where to begin
+
+- **Your physical collection:** add a title or scan a barcode, review the edition and record the copy's format and location. You can catalog a shelf without connecting a media server or adding files.
+- **Files on a drive:** configure a readable folder on the server, index it and review the matches. Linked files stay where they are. For a large library, preview bulk matching before confirming links.
+- **An existing media server:** add your Plex/Jellyfin connection and sync its catalog. Connected titles can sit alongside physical copies and local files in the same library.
+
+Read [Using your library](https://github.com/blankboxcode/blankbox-community/wiki/Using-Your-Library) for those workflows and [Organizing collections](https://github.com/blankboxcode/blankbox-community/wiki/Organizing-Collections) for grouping titles and recording activity.
 
 Use the exact [Linux](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/LINUX.md), [Docker](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/DOCKER.md) or [Windows](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/WINDOWS.md) guide for commands. Source folders must already be mounted and readable by the service account. A backup destination must be separately writable. Indexing and linking do not copy or rename original files.
 
