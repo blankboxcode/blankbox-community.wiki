@@ -20,6 +20,6 @@ Your library runs on your computer. You can catalog and organize it offline with
 
 Use the README's [ZIP installation](https://github.com/blankboxcode/blankbox-community#install-from-a-zip) or [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker). Linux and Docker on Linux share one installation ZIP. Windows x64 has its own ZIP and remains **experimental**. Installation packages include the prebuilt interface; source downloads are for developers.
 
-The guides inside each package describe its exact commands. This wiki explains the workflows around them. [Download packages](https://github.com/blankboxcode/blankbox-community/releases/tag/v0.1.0-beta.8)
+The guides inside each package describe its exact commands. This wiki explains the workflows around them. [Download packages](https://github.com/blankboxcode/blankbox-community#download)
 
 Our original code is source available for personal, noncommercial use under [the license](https://github.com/blankboxcode/blankbox-community/blob/main/LICENSE). Third-party components retain their own licenses.

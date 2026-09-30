@@ -6,4 +6,4 @@
 - [Home-network access](https://github.com/blankboxcode/blankbox-community/wiki/Access-on-Your-Home-Network)
 - [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
 - [Feedback and issues](https://github.com/blankboxcode/blankbox-community/wiki/Feedback-and-Issues)
-- [Downloads](https://github.com/blankboxcode/blankbox-community/releases/tag/v0.1.0-beta.8)
+- [Downloads](https://github.com/blankboxcode/blankbox-community#download)
