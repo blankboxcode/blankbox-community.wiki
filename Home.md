@@ -14,11 +14,13 @@ Your library runs on your computer. You can catalog and organize it offline with
 | [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) | Optional reference databases, reviewed matches and independent updates. |
 | [Home-network access](https://github.com/blankboxcode/blankbox-community/wiki/Access-on-Your-Home-Network) | This-computer access, server IP addresses, optional friendly names and troubleshooting. |
 | [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery) | What backups protect, separate source-drive originals and restoring a library. |
+| [Updating Blank Box](https://github.com/blankboxcode/blankbox-community/wiki/Updating-Blank-Box) | Updating an existing Linux/Docker installation and keeping rollback material. |
+| [Accounts and sign-in](https://github.com/blankboxcode/blankbox-community/wiki/Accounts-and-Sign-in) | Local passwords, recovery keys and optional OIDC for the shared household account. |
 | [Feedback and issues](https://github.com/blankboxcode/blankbox-community/wiki/Feedback-and-Issues) | Getting help, reporting a problem and sharing an idea or experience. |
 
 ## Download and install
 
-Use the README's [ZIP installation](https://github.com/blankboxcode/blankbox-community#install-from-a-zip) or [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker). Linux and Docker on Linux share one installation ZIP. Windows x64 has its own ZIP and remains **experimental**. Installation packages include the prebuilt interface; source downloads are for developers.
+Use the README's [ZIP installation](https://github.com/blankboxcode/blankbox-community#install-from-a-zip) or [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker). Linux and Docker on Linux share one installation ZIP. Windows x64 retains its separate older beta.8 ZIP and remains **experimental**. Installation packages include the prebuilt interface; source downloads are for developers.
 
 The guides inside each package describe its exact commands. This wiki explains the workflows around them. [Download packages](https://github.com/blankboxcode/blankbox-community#download)
 

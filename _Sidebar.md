@@ -6,4 +6,6 @@
 - [Home-network access](https://github.com/blankboxcode/blankbox-community/wiki/Access-on-Your-Home-Network)
 - [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
 - [Feedback and issues](https://github.com/blankboxcode/blankbox-community/wiki/Feedback-and-Issues)
+- [Updating Blank Box](https://github.com/blankboxcode/blankbox-community/wiki/Updating-Blank-Box)
+- [Accounts and sign-in](https://github.com/blankboxcode/blankbox-community/wiki/Accounts-and-Sign-in)
 - [Downloads](https://github.com/blankboxcode/blankbox-community#download)

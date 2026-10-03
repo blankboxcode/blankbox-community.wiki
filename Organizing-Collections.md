@@ -36,4 +36,4 @@ Use **Plan missing titles** for a chosen collection goal. Add an **Intend to Buy
 
 Saved collections and your confirmed facts remain usable when you remove an optional metapack. Back them up along with the rest of your catalog.
 
-[Detailed collections guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/COLLECTIONS.md) · [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
+[Detailed collections guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/COLLECTIONS.md) · [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)

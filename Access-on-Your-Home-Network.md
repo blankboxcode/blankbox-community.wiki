@@ -20,4 +20,4 @@ If the IP address works but `blankbox.local` does not, use the IP address and ch
 
 If server-local access works but the IP does not, check the selected access mode and host firewall. The installer does not open router or firewall ports. Outside-home access needs a separately configured private access path; do not forward a router port just to solve a same-network connection problem.
 
-The default Docker setup also publishes only to host loopback; the Linux wizard's numbered choices do not configure Docker. See the exact [Networking](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/NETWORKING.md) and [Docker](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.9/guides/DOCKER.md) guides for your installation.
+The default Docker setup also publishes only to host loopback; the Linux wizard's numbered choices do not configure Docker. See the exact [Networking](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/NETWORKING.md) and [Docker](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/DOCKER.md) guides for your installation.

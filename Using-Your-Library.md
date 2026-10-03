@@ -4,7 +4,7 @@ A Blank Box title brings together the details, physical copies and digital sourc
 
 ## Add physical copies
 
-Open **Physical Media** to add a title, or use **Import → Scan physical items** for a barcode. Review the suggested title and edition, then record the copy's format, condition and location. Multiple copies can have different locations or conditions.
+Open **Add physical item** and enter the title, format and location on the same screen used for matching. Search **My Library** for a saved title or **Blank Box Database** for an installed reference. You can also enter your own details or scan a barcode. Choose starting formats by media type and a preferred title-search source in **Settings → Collection → Physical Media preferences**. Multiple copies keep their own condition and location.
 
 Barcode scanning needs camera permission and a secure browser context such as localhost or HTTPS. Manual code entry and barcode photos are alternatives. An unknown code can still be cataloged manually. A title match alone does not identify an exact edition, and a scanned reference does not become an owned copy until you confirm it.
 
@@ -19,7 +19,7 @@ Configure a source folder on the computer running Blank Box, with permission for
 
 Indexing and linking leave originals in place. Copying files into managed storage is a separate confirmed action. Disconnecting a drive makes its files unavailable without erasing your saved title or ownership records. A changed file or drive identity needs review before access resumes.
 
-[Large-library import guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/LARGE-LIBRARY.md)
+[Large-library import guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/LARGE-LIBRARY.md)
 
 ## Connect Plex or Jellyfin
 
@@ -27,13 +27,15 @@ Add your existing server under **Settings → Connections**, enter its reachable
 
 A connected catalog adds title information and service sources. It does not copy the server's media into Blank Box or create owned physical copies. Playback opens the connected service, where you may need to sign in separately. The provider must be reachable from the device using it.
 
-[Connection guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/CONNECTION-KEYS.md)
+[Connection guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/CONNECTION-KEYS.md)
 
 ## Edit details and choose artwork
 
-Open a title's **Edit details** to correct shared information. Review an offline or connected match before applying its facts. Copy condition and shelf location belong to the physical copy; file location and size belong to its source.
+Open a title to see its artwork, edition choices and playback in a popup over your library. Choose **Edit title details** for shared information, **Edit this copy** for the selected physical copy, or **Choose details source** beside the cover. Review an offline or connected match before applying its facts.
 
-You can choose a details source or save your own corrections and cover art. Confirmed facts and owner edits remain in your catalog when an optional reference pack is removed. Provider covers remain connected references; uploaded owner artwork is saved catalog data.
+Use **Edit artwork** beside the cover to save several images for a title or physical edition, label front/back/spine artwork, and choose the main cover. Music covers use a square view without cropping. Packaging and release labels accept suggested or custom values. Your saved artwork and corrections remain in the catalog when a reference pack is removed. Provider covers remain connected references.
+
+Record purchased, redeemed or code-included digital platforms under **Digital purchases & codes → Add record**. These records indicate ownership or a code; they do not create playable media or redeem a code. Editable streaming service names/links and Movies Anywhere searches are separate from actual playback. See [Collector details](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/COLLECTOR-DETAILS.md).
 
 ## Read, listen and watch
 
@@ -41,4 +43,4 @@ Open a title and choose an available source. Blank Box directly plays files your
 
 Music tracks, episodes and audiobook parts can remain distinct sources under a title. Physical disc records describe your copies; playing a video disc requires an authorized compatible player on the computer with the drive. Blank Box does not include video transcoding or protected-disc copying.
 
-[Playback guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/guides/PLAYBACK.md) · [Organizing collections](https://github.com/blankboxcode/blankbox-community/wiki/Organizing-Collections) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
+[Playback guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/PLAYBACK.md) · [Organizing collections](https://github.com/blankboxcode/blankbox-community/wiki/Organizing-Collections) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
