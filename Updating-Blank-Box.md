@@ -15,6 +15,8 @@ The installer retains your library, account, port, access mode, sources and back
 
 ## Docker
 
+For a locally built image, follow [Switch to the official Docker image](https://github.com/blankboxcode/blankbox-community/wiki/Switch-to-the-Official-Docker-Image). Changing to [Portainer](https://github.com/blankboxcode/blankbox-community/wiki/Docker-and-Portainer) is a separate step after the image update works.
+
 You can switch from a locally built image to our prebuilt image using the same update steps. Copy your existing `.env`, local Compose overrides and referenced secret files into the new setup folder. Keep the same project, UID/GID, port and volume or bind folder. Relative paths must still point to the same existing folders. Keep the current container running, then run:
 
 ```sh

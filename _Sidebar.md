@@ -1,5 +1,7 @@
 - [Home](https://github.com/blankboxcode/blankbox-community/wiki)
 - [Getting started](https://github.com/blankboxcode/blankbox-community/wiki/Getting-Started)
+- [Docker and Portainer](https://github.com/blankboxcode/blankbox-community/wiki/Docker-and-Portainer)
+- [Switch to the official Docker image](https://github.com/blankboxcode/blankbox-community/wiki/Switch-to-the-Official-Docker-Image)
 - [Using your library](https://github.com/blankboxcode/blankbox-community/wiki/Using-Your-Library)
 - [Organizing collections](https://github.com/blankboxcode/blankbox-community/wiki/Organizing-Collections)
 - [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks)
