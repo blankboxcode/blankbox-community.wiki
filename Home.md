@@ -20,7 +20,7 @@ Your library runs on your computer. You can catalog and organize it offline with
 
 ## Download and install
 
-Use the README's [ZIP installation](https://github.com/blankboxcode/blankbox-community#install-from-a-zip) or [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker). Linux and Docker on Linux share one installation ZIP. Windows x64 retains its separate older beta.8 ZIP and remains **experimental**. Installation packages include the prebuilt interface; source downloads are for developers.
+Use the README's [ZIP installation](https://github.com/blankboxcode/blankbox-community#install-from-a-zip) or [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker). Native Linux uses the full installation ZIP. Docker on Linux Intel/AMD uses a small signed setup ZIP and pulls our public image; there is no local application build. The [Docker guide](https://github.com/blankboxcode/blankbox-community/blob/main/guides/DOCKER.md) also includes a Compose URL for new libraries and Docker managers. Windows x64 retains its separate older download and remains **experimental**. The application includes the prebuilt interface; source downloads are for developers.
 
 The guides inside each package describe its exact commands. This wiki explains the workflows around them. [Download packages](https://github.com/blankboxcode/blankbox-community#download)
 
