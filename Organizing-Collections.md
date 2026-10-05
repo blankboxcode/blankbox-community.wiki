@@ -22,9 +22,17 @@ Open a title's **Edit details → Custom genres** to add labels such as Holiday 
 
 Your collection membership, custom genres and local activity are saved library records. Removing a collection removes its grouping without deleting its titles or originals.
 
+## Physical box sets
+
+A box set is one owned package containing several movies or TV seasons. Add the first title as a physical copy, open its edition and choose **Make this a box set**. Name the package, then include saved titles or enter missing ones. Choose a season when the package contains part of a TV series.
+
+Physical Media shows one card per box set. Open it to edit contents, location, packaging and release label. Included titles remain searchable and retain their own artwork, details and playback sources. Separately owned copies stay separate. One three-film package is one package, one owned copy and three titles.
+
+[Box set guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/guides/COLLECTIONS.md#physical-box-sets)
+
 ## Record local activity
 
-Use a title's **Overview** to record Not started, In progress or Completed. The wording follows the media type. **History** retains recorded events and lets you undo one without deleting the history.
+Use a title's **Activity** to record Not started, In progress or Completed. The wording follows the media type. **History** retains recorded events and lets you undo one without deleting the history.
 
 TV season and episode activity is separate from whole-series activity. Reading or listening resume positions and connected-service refreshes do not automatically change these manual local status records.
 
@@ -36,4 +44,4 @@ Use **Plan missing titles** for a chosen collection goal. Add an **Intend to Buy
 
 Saved collections and your confirmed facts remain usable when you remove an optional metapack. Back them up along with the rest of your catalog.
 
-[Detailed collections guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/COLLECTIONS.md) · [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
+[Detailed collections guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/guides/COLLECTIONS.md) · [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)

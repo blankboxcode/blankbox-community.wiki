@@ -6,4 +6,4 @@ If you forget your password, select **Forgot password? Use recovery key**, enter
 
 For OIDC, claim your local account first, configure your provider and exact callback, then explicitly link it under **Settings → General → Account sign-in and recovery** using your local password. OIDC does not add users or configure HTTPS or outside-home access. Local password sign-in and recovery remain available when your provider is offline.
 
-Follow [Accounts and password recovery](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/guides/ACCOUNTS.md) for configuration and recovery-key paths. These OIDC features are in the current Linux/Docker package; the older experimental Windows download does not include them.
+Follow [Accounts and password recovery](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/guides/ACCOUNTS.md) for configuration and recovery-key paths. These OIDC features are in the current Linux/Docker package; the older experimental Windows download does not include them.

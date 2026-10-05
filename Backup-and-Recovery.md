@@ -6,7 +6,7 @@ Indexing and linking leave original movies, music, books and other files on thei
 
 ## Try a restore without replacing your library
 
-Use the [Recovery guide](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.10/RECOVERY.md) included with your installation. Create a complete recovery point on a separate configured backup drive and wait for success. Keep the whole `blank-box-backup` tree, including shared managed media and paired snapshot assets.
+Use the [Recovery guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/RECOVERY.md) included with your installation. Create a complete recovery point on a separate configured backup drive and wait for success. Keep the whole `blank-box-backup` tree, including shared managed media and paired snapshot assets.
 
 For a separate Linux restore test, extract the matching Community installation package and backup tree into separate folders. Do not run the normal setup wizard first. `restore.py --full` creates a new empty data destination; `server.py` then runs that review copy on a separate port. This is a foreground test, not a systemd replacement. Keep your main library authoritative and both original folders intact.
 

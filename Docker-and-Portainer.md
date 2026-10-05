@@ -2,7 +2,7 @@
 
 We provide a public prebuilt image for Linux Intel/AMD Docker hosts. You do not need to build Blank Box locally or sign in to GitHub to pull it.
 
-- For a new library with Docker Compose, use the [Docker quick start](https://github.com/blankboxcode/blankbox-community#quick-start-with-docker) and small signed setup ZIP.
+- For a new library with Docker Compose, use the [Docker quick start](https://github.com/blankboxcode/blankbox-community#install-with-docker) and small signed setup ZIP.
 - For a new Portainer stack, follow [Run Blank Box with Portainer](https://github.com/blankboxcode/blankbox-community/blob/main/guides/PORTAINER.md). Choose Web editor and paste the standard Compose file, or select the repository and Compose path given there. We have checked Portainer CE 2.45.1 Web editor deployment on Linux/amd64.
 - Already running a locally built image? Follow [Switch to the official Docker image](https://github.com/blankboxcode/blankbox-community/wiki/Switch-to-the-Official-Docker-Image) with your existing settings and library.
 
