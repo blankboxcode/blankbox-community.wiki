@@ -1,1 +1,1 @@
-We clarify instructions here; use the guides included with your installed version for its exact commands. Windows remains experimental. [Report feedback](https://github.com/blankboxcode/blankbox-community/issues/new/choose) without sharing household data or credentials.
+Use the guides included with your installed version for its exact commands. Windows remains experimental. [Report feedback](https://github.com/blankboxcode/blankbox-community/issues/new/choose) without sharing household data or credentials.

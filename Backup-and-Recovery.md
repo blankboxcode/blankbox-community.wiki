@@ -1,12 +1,12 @@
 # Backup and recovery
 
-We protect saved catalog records, owner edits/artwork, physical-copy records, collections and managed files. A complete recovery point also pairs the catalog with its installed offline-pack assets.
+A library backup includes saved catalog records, corrections, uploaded artwork, physical copies, collections and managed files. A complete recovery point also pairs the catalog with its installed offline-pack assets.
 
 Indexing and linking leave original movies, music, books and other files on their drives. A library recovery point does not copy an entire drive or recreate missing linked originals. Copies of eligible photos, home videos and personal files require a separate confirmed Import action. Protect original source bytes separately if you need them recoverable.
 
 ## Try a restore without replacing your library
 
-Use the [Recovery guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/RECOVERY.md) included with your installation. Create a complete recovery point on a separate configured backup drive and wait for success. Keep the whole `blank-box-backup` tree, including shared managed media and paired snapshot assets.
+Use the [Recovery guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.1/RECOVERY.md) included with your installation. Create a complete recovery point on a separate configured backup drive and wait for success. Keep the whole `blank-box-backup` tree, including shared managed media and paired snapshot assets.
 
 For a separate Linux restore test, extract the matching Community installation package and backup tree into separate folders. Do not run the normal setup wizard first. `restore.py --full` creates a new empty data destination; `server.py` then runs that review copy on a separate port. This is a foreground test, not a systemd replacement. Keep your main library authoritative and both original folders intact.
 

@@ -1,11 +1,30 @@
 # Feedback and issues
 
-We use [GitHub Issues](https://github.com/blankboxcode/blankbox-community/issues) for questions, problems, ideas and experiences. [Open a report](https://github.com/blankboxcode/blankbox-community/issues/new/choose) after searching for the same problem.
+Tell us how Blank Box is working for you, what was confusing and what you’d like to see next.
 
-Choose **Bug report** for unexpected behavior, **Setup help** for a blocked guide step, **Feedback or feature idea** for workflow suggestions, or **Share your experience** to describe how Blank Box fits your devices and collection. Describe one problem per report. If the same issue already exists, add your version and result there.
+[Open a report](https://github.com/blankboxcode/blankbox-community/issues/new/choose) or [search existing issues](https://github.com/blankboxcode/blankbox-community/issues).
 
-Include the installed version, installation method, device/OS, action, expected result and actual result. Name the browser and filesystem when relevant. A short reproduction with sample names helps us understand a problem.
+## Choose a report
 
-Reports and attachments are public. Use sample titles and generic paths. Remove credentials, household titles, local addresses and private paths from screenshots or logs. Do not upload catalogs, backups, media, recovery keys, provider tokens or session files. Compare recovery evidence privately and report only the outcome.
+| Report | Use it for |
+| --- | --- |
+| Bug report | Something failed or behaved differently from what you expected. |
+| Setup help | Installation, sign-in, source folders, networking or recovery instructions are unclear. |
+| Feedback or feature idea | A workflow could be clearer, or you have an idea for a future change. |
+| Share your experience | Describe using Blank Box on your devices, with your storage or as part of your everyday routine. |
 
-We review reports on a best-effort basis without a guaranteed response time. We may request a smaller reproduction, link a duplicate or defer a feature. See the repository's [Feedback guide](https://github.com/blankboxcode/blankbox-community/blob/main/FEEDBACK.md) and [Support guide](https://github.com/blankboxcode/blankbox-community/blob/main/SUPPORT.md).
+For a bug or setup question, include the exact Blank Box version, operating system, installation method, browser/device, action, expected result and actual result. Include a short reproduction using sample names if possible. If you do not know a detail, say so rather than guessing.
+
+Search for an existing report first. If you find the same problem, add your version and result there. Keep a different problem in a separate issue so we can track the fix.
+
+## Keep your household private
+
+Issues are public. Use names such as `Sample Album` or `Example Book`, and replace private paths with `/path/to/source`. Do not upload catalogs, backups, media, recovery keys, passwords, provider tokens or session files. Crop or redact screenshots and log excerpts before posting; logs can contain titles, paths and addresses. A small example is enough; keep your actual library private.
+
+For recovery questions, report the step and outcome rather than the underlying household records.
+
+## What to expect
+
+We read reports as time allows. We may ask for a small example or more details about your setup. We can’t promise a response time or that every suggestion will be added, but your feedback helps us decide what to work on.
+
+Find the installation packages on the [Downloads page](https://github.com/blankboxcode/blankbox-community/releases/latest) and everyday guidance in the [wiki](https://github.com/blankboxcode/blankbox-community/wiki). Windows remains experimental. Use the guides shipped with your installed version for its exact commands.

@@ -22,4 +22,4 @@ Core software and metapacks have independent, optional update paths. Verify a do
 
 A complete recovery point pairs saved catalog records with the installed pack assets. Keep the pair together so you can restore the same references. Pack data cannot restore missing source-drive media or supply provider cover images.
 
-[Pack contents and coverage](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/METAPACKS.md) · [Updates](https://github.com/blankboxcode/blankbox-community/blob/v0.1.0-beta.8/UPDATES.md) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
+[Pack contents and coverage](https://github.com/blankboxcode/blankbox-community/blob/v1.0.1/METAPACKS.md) · [Updates](https://github.com/blankboxcode/blankbox-community/blob/main/UPDATES.md) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)

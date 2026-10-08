@@ -1,6 +1,6 @@
 # Switch to the official Docker image
 
-Already using Blank Box with an image you built locally? You can keep your existing Docker library and switch to our public prebuilt image. No new account or storage move is needed.
+Already using Blank Box with an image you built locally? You can keep your existing Docker library and switch to the public prebuilt image. No new account or storage move is needed.
 
 1. Make a complete recovery point and keep the current container running.
 2. Download and verify the small [Docker setup ZIP](https://raw.githubusercontent.com/blankboxcode/blankbox-community/main/downloads/blankbox-docker-0.1.0-beta.10-1.zip) in a new folder.

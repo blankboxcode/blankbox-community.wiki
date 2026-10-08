@@ -11,3 +11,6 @@
 - [Updating Blank Box](https://github.com/blankboxcode/blankbox-community/wiki/Updating-Blank-Box)
 - [Accounts and sign-in](https://github.com/blankboxcode/blankbox-community/wiki/Accounts-and-Sign-in)
 - [Downloads](https://github.com/blankboxcode/blankbox-community#download)
+
+- [Wishlist and Preorders](Wishlist-and-Preorders)
+- [Connected libraries](Connected-Libraries)

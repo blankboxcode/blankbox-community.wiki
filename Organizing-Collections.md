@@ -28,7 +28,7 @@ A box set is one owned package containing several movies or TV seasons. Add the 
 
 Physical Media shows one card per box set. Open it to edit contents, location, packaging and release label. Included titles remain searchable and retain their own artwork, details and playback sources. Separately owned copies stay separate. One three-film package is one package, one owned copy and three titles.
 
-[Box set guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/guides/COLLECTIONS.md#physical-box-sets)
+[Box set guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.1/guides/COLLECTIONS.md#physical-box-sets)
 
 ## Record local activity
 
@@ -44,4 +44,4 @@ Use **Plan missing titles** for a chosen collection goal. Add an **Intend to Buy
 
 Saved collections and your confirmed facts remain usable when you remove an optional metapack. Back them up along with the rest of your catalog.
 
-[Detailed collections guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.0/guides/COLLECTIONS.md) · [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)
+[Detailed collections guide](https://github.com/blankboxcode/blankbox-community/blob/v1.0.1/guides/COLLECTIONS.md) · [Offline metapacks](https://github.com/blankboxcode/blankbox-community/wiki/Offline-Metapacks) · [Backup and recovery](https://github.com/blankboxcode/blankbox-community/wiki/Backup-and-Recovery)

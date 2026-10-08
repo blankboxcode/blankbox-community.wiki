@@ -17,7 +17,7 @@ The installer retains your library, account, port, access mode, sources and back
 
 For a locally built image, follow [Switch to the official Docker image](https://github.com/blankboxcode/blankbox-community/wiki/Switch-to-the-Official-Docker-Image). Changing to [Portainer](https://github.com/blankboxcode/blankbox-community/wiki/Docker-and-Portainer) is a separate step after the image update works.
 
-You can switch from a locally built image to our prebuilt image using the same update steps. Copy your existing `.env` and supported Compose override into the new setup folder. Keep other custom Compose files and secret/config files outside that signed folder, preserving their references. Keep the same project, UID/GID, port and volume or bind folder. Relative paths must still point to the same existing folders. Keep the current container running, then run:
+You can switch from a locally built image to the prebuilt image using the same update steps. Copy your existing `.env` and supported Compose override into the new setup folder. Keep other custom Compose files and secret/config files outside that signed folder, preserving their references. Keep the same project, UID/GID, port and volume or bind folder. Relative paths must still point to the same existing folders. Keep the current container running, then run:
 
 ```sh
 ./upgrade-docker.sh
@@ -29,6 +29,10 @@ Sign in, refresh your browser and check a few existing items, artwork and source
 
 ## Compatibility and rollback
 
-Version 1.0.0 keeps API 1 and catalog schema 22. Current schema 22 Linux/Docker libraries update without a schema migration; older schema 20 libraries migrate to 22. Older code needs the paired pre-update catalog/assets snapshot; preserve later edits before restoring it. The separate experimental Windows package remains beta.8/schema 20 and cannot open the upgraded catalog.
+Version 1.0.1 keeps API 1 and migrates supported Linux/Docker libraries to catalog schema 23. Version 1.0.0 cannot open schema 23. Returning to older code needs its paired pre-update catalog/assets snapshot; preserve later edits before restoring it. The separate experimental Windows package remains beta.8/schema 20 and cannot open the upgraded catalog.
 
 Use the [full update and rollback guide](https://github.com/blankboxcode/blankbox-community/blob/main/UPDATES.md) for verification, recovery preparation and rollback commands. For a saved Portainer Web editor stack, follow the [Portainer update steps](https://github.com/blankboxcode/blankbox-community/blob/main/guides/PORTAINER.md#keep-updates-and-the-stack-definition-together) to keep its definition, image and recovery point together. Library recovery cannot recreate missing linked original files.
+
+## Version 1.0.1
+
+Version 1.0.1 migrates catalog schema 22 to 23 and can consolidate clear connected duplicates in the background. Sources, copies and compatible saved details stay with the retained title. Conflicts and uncertain matches stay separate. Keep your complete pre-update catalog/assets pair: version 1.0.0 cannot read schema 23, and changing code alone does not restore the earlier arrangement. [Connected matching](Connected-Libraries) · [Recovery](Backup-and-Recovery)
